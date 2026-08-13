@@ -1,0 +1,18 @@
+﻿ability_identifier,attack_type,multiplier,note
+levitate,Ground,0.0,무효
+earth-eater,Ground,0.0,무효+회복
+volt-absorb,Electric,0.0,무효+회복
+lightning-rod,Electric,0.0,무효+특공1랭크
+motor-drive,Electric,0.0,무효+스피드1랭크
+water-absorb,Water,0.0,무효+회복
+storm-drain,Water,0.0,무효+특공1랭크
+dry-skin,Water,0.0,무효+회복
+dry-skin,Fire,1.25,불꽃 피해 증폭
+flash-fire,Fire,0.0,무효+자기 불꽃기 강화
+well-baked-body,Fire,0.0,무효+방어2랭크
+sap-sipper,Grass,0.0,무효+공격1랭크
+thick-fat,Fire,0.5,반감
+thick-fat,Ice,0.5,반감
+heatproof,Fire,0.5,반감
+water-bubble,Fire,0.5,반감(공격측 물기술 2배는 별도)
+purifying-salt,Ghost,0.5,반감(상태이상 면역은 별도)

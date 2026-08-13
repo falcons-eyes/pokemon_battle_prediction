@@ -1,0 +1,39 @@
+﻿,dtype,missing_count,missing_rate_pct,unique_count
+#,int64,0,0.0,721
+Name,object,0,0.0,800
+Name_ko,object,0,0.0,771
+Image,object,0,0.0,794
+Type 1,object,0,0.0,18
+Type 2,object,386,48.2,18
+Total,int64,0,0.0,200
+HP,int64,0,0.0,94
+Attack,int64,0,0.0,111
+Defense,int64,0,0.0,103
+Sp. Atk,int64,0,0.0,105
+Sp. Def,int64,0,0.0,92
+Speed,int64,0,0.0,108
+Generation,int64,0,0.0,6
+Legendary,bool,0,0.0,2
+Form_ko,object,750,93.8,39
+HasSecondaryType,bool,0,0.0,2
+IsFlyingType,bool,0,0.0,2
+FormOrder,int64,0,0.0,6
+IsBaseForm,bool,0,0.0,2
+IsFormVariant,bool,0,0.0,2
+IsMegaForm,bool,0,0.0,2
+IsPrimalForm,bool,0,0.0,2
+StatAverage,float64,0,0.0,200
+SpeedRatio,float64,0,0.0,570
+PhysicalMobilityRatio,float64,0,0.0,605
+DurabilityRatio,float64,0,0.0,587
+OffenseRatio,float64,0,0.0,533
+AttackBias,float64,0,0.0,559
+DefenseBias,float64,0,0.0,442
+SpeedPercentile,float64,0,0.0,108
+AttackPercentile,float64,0,0.0,111
+DefensePercentile,float64,0,0.0,103
+TotalPercentile,float64,0,0.0,200
+AttackStyle,object,0,0.0,3
+MobilityClass,object,0,0.0,3
+DominantStat,object,0,0.0,6
+StatRange,int64,0,0.0,104

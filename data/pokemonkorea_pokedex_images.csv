@@ -1,0 +1,922 @@
+﻿Pokedex,Name_ko_site,Form_ko,ImageURL,SiteEntryID,Page,FormOrder
+1,이상해씨,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000101.png,1,1,0
+2,이상해풀,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000201.png,2,1,0
+3,이상해꽃,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000301.png,3,1,0
+3,메가이상해꽃,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000302.png,4,1,1
+3,이상해꽃,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000303.png,5,1,2
+4,파이리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000401.png,6,1,0
+5,리자드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000501.png,7,1,0
+6,리자몽,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000601.png,8,1,0
+6,메가리자몽X,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000602.png,9,1,1
+6,메가리자몽Y,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000603.png,10,1,2
+6,리자몽,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000604.png,11,1,3
+7,꼬부기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000701.png,12,1,0
+8,어니부기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000801.png,13,1,0
+9,거북왕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000901.png,14,1,0
+9,메가거북왕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000902.png,15,1,1
+9,거북왕,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/000903.png,16,1,2
+10,캐터피,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001001.png,17,1,0
+11,단데기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001101.png,18,1,0
+12,버터플,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001201.png,19,2,0
+12,버터플,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001202.png,20,2,1
+13,뿔충이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001301.png,21,2,0
+14,딱충이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001401.png,22,2,0
+15,독침붕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001501.png,23,2,0
+15,메가독침붕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001502.png,24,2,1
+16,구구,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001601.png,25,2,0
+17,피죤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001701.png,26,2,0
+18,피죤투,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001801.png,27,2,0
+18,메가피죤투,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001802.png,28,2,1
+19,꼬렛,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001901.png,29,2,0
+19,꼬렛,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/001902.png,30,2,1
+20,레트라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002001.png,31,2,0
+20,레트라,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002002.png,32,2,1
+21,깨비참,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002101.png,33,2,0
+22,깨비드릴조,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002201.png,34,2,0
+23,아보,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002301.png,35,2,0
+24,아보크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002401.png,36,2,0
+25,피카츄,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002501.png,37,3,0
+25,피카츄,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002502.png,38,3,1
+26,라이츄,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002601.png,39,3,0
+26,라이츄,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002602.png,40,3,1
+26,메가라이츄X,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002603.png,41,3,2
+26,메가라이츄Y,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002604.png,42,3,3
+27,모래두지,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002701.png,43,3,0
+27,모래두지,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002702.png,44,3,1
+28,고지,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002801.png,45,3,0
+28,고지,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002802.png,46,3,1
+29,니드런♀,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/002901.png,47,3,0
+30,니드리나,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003001.png,48,3,0
+31,니드퀸,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003101.png,49,3,0
+32,니드런♂,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003201.png,50,3,0
+33,니드리노,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003301.png,51,3,0
+34,니드킹,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003401.png,52,3,0
+35,삐삐,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003501.png,53,3,0
+36,픽시,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003601.png,54,3,0
+36,메가픽시,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003602.png,55,4,1
+37,식스테일,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003701.png,56,4,0
+37,식스테일,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003702.png,57,4,1
+38,나인테일,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003801.png,58,4,0
+38,나인테일,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003802.png,59,4,1
+39,푸린,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/003901.png,60,4,0
+40,푸크린,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/004001.png,61,4,0
+41,주뱃,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/004101.png,62,4,0
+42,골뱃,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/004201.png,63,4,0
+43,뚜벅쵸,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/004301.png,64,4,0
+44,냄새꼬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/004401.png,65,4,0
+45,라플레시아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/004501.png,66,4,0
+46,파라스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/004601.png,67,4,0
+47,파라섹트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/004701.png,68,4,0
+48,콘팡,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/004801.png,69,4,0
+49,도나리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/004901.png,70,4,0
+50,디그다,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005001.png,71,4,0
+50,디그다,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005002.png,72,4,1
+51,닥트리오,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005101.png,73,5,0
+51,닥트리오,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005102.png,74,5,1
+52,나옹,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005201.png,75,5,0
+52,나옹,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005202.png,76,5,1
+52,나옹,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005203.png,77,5,2
+52,나옹,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005204.png,78,5,3
+53,페르시온,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005301.png,79,5,0
+53,페르시온,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005302.png,80,5,1
+54,고라파덕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005401.png,81,5,0
+55,골덕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005501.png,82,5,0
+56,망키,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005601.png,83,5,0
+57,성원숭,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005701.png,84,5,0
+58,가디,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005801.png,85,5,0
+58,가디,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005802.png,86,5,1
+59,윈디,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005901.png,87,5,0
+59,윈디,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/005902.png,88,5,1
+60,발챙이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006001.png,89,5,0
+61,슈륙챙이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006101.png,90,5,0
+62,강챙이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006201.png,91,6,0
+63,캐이시,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006301.png,92,6,0
+64,윤겔라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006401.png,93,6,0
+65,후딘,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006501.png,94,6,0
+65,메가후딘,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006502.png,95,6,1
+66,알통몬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006601.png,96,6,0
+67,근육몬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006701.png,97,6,0
+68,괴력몬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006801.png,98,6,0
+68,괴력몬,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006802.png,99,6,1
+69,모다피,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/006901.png,100,6,0
+70,우츠동,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007001.png,101,6,0
+71,우츠보트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007101.png,102,6,0
+71,메가우츠보트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007102.png,103,6,1
+72,왕눈해,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007201.png,104,6,0
+73,독파리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007301.png,105,6,0
+74,꼬마돌,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007401.png,106,6,0
+74,꼬마돌,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007402.png,107,6,1
+75,데구리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007501.png,108,6,0
+75,데구리,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007502.png,109,7,1
+76,딱구리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007601.png,110,7,0
+76,딱구리,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007602.png,111,7,1
+77,포니타,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007701.png,112,7,0
+77,포니타,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007702.png,113,7,1
+78,날쌩마,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007801.png,114,7,0
+78,날쌩마,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007802.png,115,7,1
+79,야돈,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007901.png,116,7,0
+79,야돈,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/007902.png,117,7,1
+80,야도란,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008001.png,118,7,0
+80,메가야도란,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008002.png,119,7,1
+80,야도란,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008003.png,120,7,2
+81,코일,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008101.png,121,7,0
+82,레어코일,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008201.png,122,7,0
+83,파오리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008301.png,123,7,0
+83,파오리,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008302.png,124,7,1
+84,두두,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008401.png,125,7,0
+85,두트리오,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008501.png,126,7,0
+86,쥬쥬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008601.png,127,8,0
+87,쥬레곤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008701.png,128,8,0
+88,질퍽이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008801.png,129,8,0
+88,질퍽이,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008802.png,130,8,1
+89,질뻐기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008901.png,131,8,0
+89,질뻐기,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/008902.png,132,8,1
+90,셀러,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009001.png,133,8,0
+91,파르셀,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009101.png,134,8,0
+92,고오스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009201.png,135,8,0
+93,고우스트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009301.png,136,8,0
+94,팬텀,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009401.png,137,8,0
+94,메가팬텀,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009402.png,138,8,1
+94,팬텀,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009403.png,139,8,2
+95,롱스톤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009501.png,140,8,0
+96,슬리프,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009601.png,141,8,0
+97,슬리퍼,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009701.png,142,8,0
+98,크랩,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009801.png,143,8,0
+99,킹크랩,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009901.png,144,8,0
+99,킹크랩,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/009902.png,145,9,1
+100,찌리리공,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010001.png,146,9,0
+100,찌리리공,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010002.png,147,9,1
+101,붐볼,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010101.png,148,9,0
+101,붐볼,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010102.png,149,9,1
+102,아라리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010201.png,150,9,0
+103,나시,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010301.png,151,9,0
+103,나시,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010302.png,152,9,1
+104,탕구리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010401.png,153,9,0
+105,텅구리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010501.png,154,9,0
+105,텅구리,알로라의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010502.png,155,9,1
+106,시라소몬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010601.png,156,9,0
+107,홍수몬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010701.png,157,9,0
+108,내루미,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010801.png,158,9,0
+109,또가스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/010901.png,159,9,0
+110,또도가스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011001.png,160,9,0
+110,또도가스,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011002.png,161,9,1
+111,뿔카노,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011101.png,162,9,0
+112,코뿌리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011201.png,163,10,0
+113,럭키,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011301.png,164,10,0
+114,덩쿠리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011401.png,165,10,0
+115,캥카,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011501.png,166,10,0
+115,메가캥카,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011502.png,167,10,1
+116,쏘드라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011601.png,168,10,0
+117,시드라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011701.png,169,10,0
+118,콘치,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011801.png,170,10,0
+119,왕콘치,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/011901.png,171,10,0
+120,별가사리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012001.png,172,10,0
+121,아쿠스타,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012101.png,173,10,0
+121,메가아쿠스타,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012102.png,174,10,1
+122,마임맨,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012201.png,175,10,0
+122,마임맨,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012202.png,176,10,1
+123,스라크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012301.png,177,10,0
+124,루주라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012401.png,178,10,0
+125,에레브,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012501.png,179,10,0
+126,마그마,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012601.png,180,10,0
+127,쁘사이저,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012701.png,181,11,0
+127,메가쁘사이저,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012702.png,182,11,1
+128,켄타로스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012801.png,183,11,0
+128,켄타로스,팔데아의 모습 / 컴뱃종,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012802.png,184,11,1
+128,켄타로스,팔데아의 모습 / 블레이즈종,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012803.png,185,11,2
+128,켄타로스,팔데아의 모습 / 워터종,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012804.png,186,11,3
+129,잉어킹,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/012901.png,187,11,0
+130,갸라도스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013001.png,188,11,0
+130,메가갸라도스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013002.png,189,11,1
+131,라프라스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013103.png,190,11,0
+131,라프라스,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013104.png,191,11,1
+132,메타몽,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013201.png,192,11,0
+133,이브이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013301.png,193,11,0
+133,이브이,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013302.png,194,11,1
+134,샤미드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013401.png,195,11,0
+135,쥬피썬더,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013501.png,196,11,0
+136,부스터,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013601.png,197,11,0
+137,폴리곤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013701.png,198,11,0
+138,암나이트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013801.png,199,12,0
+139,암스타,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/013901.png,200,12,0
+140,투구,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014001.png,201,12,0
+141,투구푸스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014101.png,202,12,0
+142,프테라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014201.png,203,12,0
+142,메가프테라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014202.png,204,12,1
+143,잠만보,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014301.png,205,12,0
+143,잠만보,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014302.png,206,12,1
+144,프리져,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014401.png,207,12,0
+144,프리져,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014402.png,208,12,1
+145,썬더,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014501.png,209,12,0
+145,썬더,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014502.png,210,12,1
+146,파이어,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014601.png,211,12,0
+146,파이어,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014602.png,212,12,1
+147,미뇽,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014701.png,213,12,0
+148,신뇽,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014801.png,214,12,0
+149,망나뇽,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014901.png,215,12,0
+149,메가망나뇽,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/014902.png,216,12,1
+150,뮤츠,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015001.png,217,13,0
+150,메가뮤츠X,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015002.png,218,13,1
+150,메가뮤츠Y,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015003.png,219,13,2
+151,뮤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015101.png,220,13,0
+152,치코리타,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015201.png,221,13,0
+153,베이리프,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015301.png,222,13,0
+154,메가니움,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015401.png,223,13,0
+154,메가메가니움,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015402.png,224,13,1
+155,브케인,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015501.png,225,13,0
+156,마그케인,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015601.png,226,13,0
+157,블레이범,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015701.png,227,13,0
+157,블레이범,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015702.png,228,13,1
+158,리아코,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015801.png,229,13,0
+159,엘리게이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/015901.png,230,13,0
+160,장크로다일,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/016001.png,231,13,0
+160,메가장크로다일,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/016002.png,232,13,1
+161,꼬리선,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/016101.png,233,13,0
+162,다꼬리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/016201.png,234,13,0
+163,부우부,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/016301.png,235,14,0
+164,야부엉,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/016401.png,236,14,0
+165,레디바,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/016501.png,237,14,0
+166,레디안,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/016601.png,238,14,0
+167,페이검,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/016701.png,239,14,0
+168,아리아도스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/016801.png,240,14,0
+169,크로뱃,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/016901.png,241,14,0
+170,초라기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/017001.png,242,14,0
+171,랜턴,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/017101.png,243,14,0
+172,피츄,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/017201.png,244,14,0
+173,삐,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/017301.png,245,14,0
+174,푸푸린,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/017401.png,246,14,0
+175,토게피,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/017501.png,247,14,0
+176,토게틱,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/017601.png,248,14,0
+177,네이티,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/017701.png,249,14,0
+178,네이티오,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/017801.png,250,14,0
+179,메리프,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/017901.png,251,14,0
+180,보송송,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/018001.png,252,14,0
+181,전룡,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/018101.png,253,15,0
+181,메가전룡,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/018102.png,254,15,1
+182,아르코,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/018201.png,255,15,0
+183,마릴,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/018301.png,256,15,0
+184,마릴리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/018401.png,257,15,0
+185,꼬지모,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/018501.png,258,15,0
+186,왕구리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/018601.png,259,15,0
+187,통통코,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/018701.png,260,15,0
+188,두코,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/018801.png,261,15,0
+189,솜솜코,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/018901.png,262,15,0
+190,에이팜,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019001.png,263,15,0
+191,해너츠,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019101.png,264,15,0
+192,해루미,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019201.png,265,15,0
+193,왕자리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019301.png,266,15,0
+194,우파,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019401.png,267,15,0
+194,우파,팔데아의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019402.png,268,15,1
+195,누오,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019501.png,269,15,0
+196,에브이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019601.png,270,15,0
+197,블래키,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019701.png,271,16,0
+198,니로우,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019801.png,272,16,0
+199,야도킹,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019901.png,273,16,0
+199,야도킹,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/019902.png,274,16,1
+200,무우마,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/020001.png,275,16,0
+201,안농,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/020101.png,276,16,0
+202,마자용,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/020201.png,277,16,0
+203,키링키,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/020301.png,278,16,0
+204,피콘,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/020401.png,279,16,0
+205,쏘콘,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/020501.png,280,16,0
+206,노고치,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/020601.png,281,16,0
+207,글라이거,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/020701.png,282,16,0
+208,강철톤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/020801.png,283,16,0
+208,메가강철톤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/020802.png,284,16,1
+209,블루,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/020901.png,285,16,0
+210,그랑블루,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021001.png,286,16,0
+211,침바루,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021101.png,287,16,0
+211,침바루,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021102.png,288,16,1
+212,핫삼,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021201.png,289,17,0
+212,메가핫삼,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021202.png,290,17,1
+213,단단지,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021301.png,291,17,0
+214,헤라크로스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021401.png,292,17,0
+214,메가헤라크로스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021402.png,293,17,1
+215,포푸니,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021501.png,294,17,0
+215,포푸니,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021502.png,295,17,1
+216,깜지곰,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021601.png,296,17,0
+217,링곰,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021701.png,297,17,0
+218,마그마그,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021801.png,298,17,0
+219,마그카르고,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/021901.png,299,17,0
+220,꾸꾸리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022001.png,300,17,0
+221,메꾸리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022101.png,301,17,0
+222,코산호,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022201.png,302,17,0
+222,코산호,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022202.png,303,17,1
+223,총어,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022301.png,304,17,0
+224,대포무노,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022401.png,305,17,0
+225,딜리버드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022501.png,306,17,0
+226,만타인,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022601.png,307,18,0
+227,무장조,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022701.png,308,18,0
+227,메가무장조,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022702.png,309,18,1
+228,델빌,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022801.png,310,18,0
+229,헬가,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022901.png,311,18,0
+229,메가헬가,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/022902.png,312,18,1
+230,킹드라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/023001.png,313,18,0
+231,코코리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/023101.png,314,18,0
+232,코리갑,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/023201.png,315,18,0
+233,폴리곤2,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/023301.png,316,18,0
+234,노라키,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/023401.png,317,18,0
+235,루브도,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/023501.png,318,18,0
+236,배루키,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/023601.png,319,18,0
+237,카포에라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/023701.png,320,18,0
+238,뽀뽀라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/023801.png,321,18,0
+239,에레키드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/023901.png,322,18,0
+240,마그비,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/024001.png,323,18,0
+241,밀탱크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/024101.png,324,18,0
+242,해피너스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/024201.png,325,19,0
+243,라이코,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/024301.png,326,19,0
+244,앤테이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/024401.png,327,19,0
+245,스이쿤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/024501.png,328,19,0
+246,애버라스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/024601.png,329,19,0
+247,데기라스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/024701.png,330,19,0
+248,마기라스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/024801.png,331,19,0
+248,메가마기라스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/024802.png,332,19,1
+249,루기아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/024901.png,333,19,0
+250,칠색조,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025001.png,334,19,0
+251,세레비,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025101.png,335,19,0
+252,나무지기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025201.png,336,19,0
+253,나무돌이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025301.png,337,19,0
+254,나무킹,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025401.png,338,19,0
+254,메가나무킹,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025402.png,339,19,1
+255,아차모,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025501.png,340,19,0
+256,영치코,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025601.png,341,19,0
+257,번치코,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025701.png,342,19,0
+257,메가번치코,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025702.png,343,20,1
+258,물짱이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025801.png,344,20,0
+259,늪짱이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/025901.png,345,20,0
+260,대짱이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026001.png,346,20,0
+260,메가대짱이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026002.png,347,20,1
+261,포챠나,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026101.png,348,20,0
+262,그라에나,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026201.png,349,20,0
+263,지그제구리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026301.png,350,20,0
+263,지그제구리,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026302.png,351,20,1
+264,직구리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026401.png,352,20,0
+264,직구리,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026402.png,353,20,1
+265,개무소,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026501.png,354,20,0
+266,실쿤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026601.png,355,20,0
+267,뷰티플라이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026701.png,356,20,0
+268,카스쿤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026801.png,357,20,0
+269,독케일,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/026901.png,358,20,0
+270,연꽃몬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/027001.png,359,20,0
+271,로토스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/027101.png,360,20,0
+272,로파파,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/027201.png,361,21,0
+273,도토링,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/027301.png,362,21,0
+274,잎새코,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/027401.png,363,21,0
+275,다탱구,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/027501.png,364,21,0
+276,테일로,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/027601.png,365,21,0
+277,스왈로,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/027701.png,366,21,0
+278,갈모매,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/027801.png,367,21,0
+279,패리퍼,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/027901.png,368,21,0
+280,랄토스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/028001.png,369,21,0
+281,킬리아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/028101.png,370,21,0
+282,가디안,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/028201.png,371,21,0
+282,메가가디안,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/028202.png,372,21,1
+283,비구술,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/028301.png,373,21,0
+284,비나방,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/028401.png,374,21,0
+285,버섯꼬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/028501.png,375,21,0
+286,버섯모,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/028601.png,376,21,0
+287,게을로,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/028701.png,377,21,0
+288,발바로,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/028801.png,378,21,0
+289,게을킹,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/028901.png,379,22,0
+290,토중몬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/029001.png,380,22,0
+291,아이스크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/029101.png,381,22,0
+292,껍질몬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/029201.png,382,22,0
+293,소곤룡,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/029301.png,383,22,0
+294,노공룡,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/029401.png,384,22,0
+295,폭음룡,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/029501.png,385,22,0
+296,마크탕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/029601.png,386,22,0
+297,하리뭉,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/029701.png,387,22,0
+298,루리리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/029801.png,388,22,0
+299,코코파스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/029901.png,389,22,0
+300,에나비,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030001.png,390,22,0
+301,델케티,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030101.png,391,22,0
+302,깜까미,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030201.png,392,22,0
+302,메가깜까미,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030202.png,393,22,1
+303,입치트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030301.png,394,22,0
+303,메가입치트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030302.png,395,22,1
+304,가보리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030401.png,396,22,0
+305,갱도라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030501.png,397,23,0
+306,보스로라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030601.png,398,23,0
+306,메가보스로라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030602.png,399,23,1
+307,요가랑,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030701.png,400,23,0
+308,요가램,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030801.png,401,23,0
+308,메가요가램,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030802.png,402,23,1
+309,썬더라이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/030901.png,403,23,0
+310,썬더볼트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031001.png,404,23,0
+310,메가썬더볼트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031002.png,405,23,1
+311,플러시,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031101.png,406,23,0
+312,마이농,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031201.png,407,23,0
+313,볼비트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031301.png,408,23,0
+314,네오비트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031401.png,409,23,0
+315,로젤리아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031501.png,410,23,0
+316,꼴깍몬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031601.png,411,23,0
+317,꿀꺽몬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031701.png,412,23,0
+318,샤프니아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031801.png,413,23,0
+319,샤크니아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031901.png,414,23,0
+319,메가샤크니아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/031902.png,415,24,1
+320,고래왕자,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/032001.png,416,24,0
+321,고래왕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/032101.png,417,24,0
+322,둔타,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/032201.png,418,24,0
+323,폭타,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/032301.png,419,24,0
+323,메가폭타,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/032302.png,420,24,1
+324,코터스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/032401.png,421,24,0
+325,피그점프,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/032501.png,422,24,0
+326,피그킹,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/032601.png,423,24,0
+327,얼루기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/032701.png,424,24,0
+328,톱치,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/032801.png,425,24,0
+329,비브라바,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/032901.png,426,24,0
+330,플라이곤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/033001.png,427,24,0
+331,선인왕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/033101.png,428,24,0
+332,밤선인,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/033201.png,429,24,0
+333,파비코,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/033301.png,430,24,0
+334,파비코리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/033401.png,431,24,0
+334,메가파비코리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/033402.png,432,24,1
+335,쟝고,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/033501.png,433,25,0
+336,세비퍼,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/033601.png,434,25,0
+337,루나톤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/033701.png,435,25,0
+338,솔록,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/033801.png,436,25,0
+339,미꾸리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/033901.png,437,25,0
+340,메깅,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/034001.png,438,25,0
+341,가재군,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/034101.png,439,25,0
+342,가재장군,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/034201.png,440,25,0
+343,오뚝군,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/034301.png,441,25,0
+344,점토도리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/034401.png,442,25,0
+345,릴링,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/034501.png,443,25,0
+346,릴리요,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/034601.png,444,25,0
+347,아노딥스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/034701.png,445,25,0
+348,아말도,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/034801.png,446,25,0
+349,빈티나,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/034901.png,447,25,0
+350,밀로틱,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035001.png,448,25,0
+351,캐스퐁,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035101.png,449,25,0
+352,켈리몬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035201.png,450,25,0
+353,어둠대신,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035301.png,451,26,0
+354,다크펫,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035401.png,452,26,0
+354,메가다크펫,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035402.png,453,26,1
+355,해골몽,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035501.png,454,26,0
+356,미라몽,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035601.png,455,26,0
+357,트로피우스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035701.png,456,26,0
+358,치렁,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035801.png,457,26,0
+358,메가치렁,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035802.png,458,26,1
+359,앱솔,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035901.png,459,26,0
+359,메가앱솔,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035902.png,460,26,1
+359,메가앱솔Z,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/035903.png,461,26,2
+360,마자,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/036001.png,462,26,0
+361,눈꼬마,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/036101.png,463,26,0
+362,얼음귀신,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/036201.png,464,26,0
+362,메가얼음귀신,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/036202.png,465,26,1
+363,대굴레오,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/036301.png,466,26,0
+364,씨레오,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/036401.png,467,26,0
+365,씨카이저,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/036501.png,468,26,0
+366,진주몽,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/036601.png,469,27,0
+367,헌테일,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/036701.png,470,27,0
+368,분홍장이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/036801.png,471,27,0
+369,시라칸,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/036901.png,472,27,0
+370,사랑동이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037001.png,473,27,0
+371,아공이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037101.png,474,27,0
+372,쉘곤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037201.png,475,27,0
+373,보만다,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037301.png,476,27,0
+373,메가보만다,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037302.png,477,27,1
+374,메탕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037401.png,478,27,0
+375,메탕구,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037501.png,479,27,0
+376,메타그로스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037601.png,480,27,0
+376,메가메타그로스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037602.png,481,27,1
+377,레지락,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037701.png,482,27,0
+378,레지아이스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037801.png,483,27,0
+379,레지스틸,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/037901.png,484,27,0
+380,라티아스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038001.png,485,27,0
+380,메가라티아스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038002.png,486,27,1
+381,라티오스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038101.png,487,28,0
+381,메가라티오스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038102.png,488,28,1
+382,가이오가,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038201.png,489,28,0
+382,원시가이오가,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038202.png,490,28,1
+383,그란돈,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038301.png,491,28,0
+383,원시그란돈,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038302.png,492,28,1
+384,레쿠쟈,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038401.png,493,28,0
+384,메가레쿠쟈,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038402.png,494,28,1
+385,지라치,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038501.png,495,28,0
+386,테오키스,노말폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038601.png,496,28,0
+386,테오키스,어택폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038602.png,497,28,1
+386,테오키스,디펜스폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038603.png,498,28,2
+386,테오키스,스피드폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038604.png,499,28,3
+387,모부기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038701.png,500,28,0
+388,수풀부기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038801.png,501,28,0
+389,토대부기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/038901.png,502,28,0
+390,불꽃숭이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/039001.png,503,28,0
+391,파이숭이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/039101.png,504,28,0
+392,초염몽,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/039201.png,505,29,0
+393,팽도리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/039301.png,506,29,0
+394,팽태자,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/039401.png,507,29,0
+395,엠페르트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/039501.png,508,29,0
+396,찌르꼬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/039601.png,509,29,0
+397,찌르버드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/039701.png,510,29,0
+398,찌르호크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/039801.png,511,29,0
+398,메가찌르호크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/039802.png,512,29,1
+399,비버니,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/039901.png,513,29,0
+400,비버통,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/040001.png,514,29,0
+401,귀뚤뚜기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/040101.png,515,29,0
+402,귀뚤톡크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/040201.png,516,29,0
+403,꼬링크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/040301.png,517,29,0
+404,럭시오,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/040401.png,518,29,0
+405,렌트라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/040501.png,519,29,0
+406,꼬몽울,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/040601.png,520,29,0
+407,로즈레이드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/040701.png,521,29,0
+408,두개도스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/040801.png,522,29,0
+409,램펄드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/040901.png,523,30,0
+410,방패톱스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041001.png,524,30,0
+411,바리톱스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041101.png,525,30,0
+412,도롱충이,초목도롱,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041201.png,526,30,0
+412,도롱충이,모래땅도롱,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041202.png,527,30,1
+412,도롱충이,슈레도롱,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041203.png,528,30,2
+413,도롱마담,초목도롱,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041301.png,529,30,0
+413,도롱마담,모래땅도롱,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041302.png,530,30,1
+413,도롱마담,슈레도롱,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041303.png,531,30,2
+414,나메일,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041401.png,532,30,0
+415,세꿀버리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041501.png,533,30,0
+416,비퀸,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041601.png,534,30,0
+417,파치리스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041701.png,535,30,0
+418,브이젤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041801.png,536,30,0
+419,플로젤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/041901.png,537,30,0
+420,체리버,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042001.png,538,30,0
+421,체리꼬,네거폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042101.png,539,30,0
+421,체리꼬,포지폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042102.png,540,30,1
+422,깝질무,서쪽바다,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042201.png,541,31,0
+422,깝질무,동쪽바다,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042202.png,542,31,1
+423,트리토돈,서쪽바다,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042301.png,543,31,0
+423,트리토돈,동쪽바다,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042302.png,544,31,1
+424,겟핸보숭,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042401.png,545,31,0
+425,흔들풍손,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042501.png,546,31,0
+426,둥실라이드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042601.png,547,31,0
+427,이어롤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042701.png,548,31,0
+428,이어롭,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042801.png,549,31,0
+428,메가이어롭,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042802.png,550,31,1
+429,무우마직,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/042901.png,551,31,0
+430,돈크로우,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/043001.png,552,31,0
+431,나옹마,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/043101.png,553,31,0
+432,몬냥이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/043201.png,554,31,0
+433,랑딸랑,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/043301.png,555,31,0
+434,스컹뿡,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/043401.png,556,31,0
+435,스컹탱크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/043501.png,557,31,0
+436,동미러,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/043601.png,558,31,0
+437,동탁군,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/043701.png,559,32,0
+438,꼬지지,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/043801.png,560,32,0
+439,흉내내,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/043901.png,561,32,0
+440,핑복,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044001.png,562,32,0
+441,페라페,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044101.png,563,32,0
+442,화강돌,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044201.png,564,32,0
+443,딥상어동,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044301.png,565,32,0
+444,한바이트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044401.png,566,32,0
+445,한카리아스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044501.png,567,32,0
+445,메가한카리아스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044502.png,568,32,1
+445,메가한카리아스Z,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044503.png,1300,32,2
+446,먹고자,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044601.png,569,32,0
+447,리오르,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044701.png,570,32,0
+448,루카리오,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044801.png,571,32,0
+448,메가루카리오,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044802.png,572,32,1
+448,메가루카리오Z,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044803.png,573,32,2
+449,히포포타스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/044901.png,574,32,0
+450,하마돈,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/045001.png,575,32,0
+451,스콜피,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/045101.png,576,33,0
+452,드래피온,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/045201.png,577,33,0
+453,삐딱구리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/045301.png,578,33,0
+454,독개굴,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/045401.png,579,33,0
+455,무스틈니,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/045501.png,580,33,0
+456,형광어,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/045601.png,581,33,0
+457,네오라이트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/045701.png,582,33,0
+458,타만타,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/045801.png,583,33,0
+459,눈쓰개,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/045901.png,584,33,0
+460,눈설왕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/046001.png,585,33,0
+460,메가눈설왕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/046002.png,586,33,1
+461,포푸니라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/046101.png,587,33,0
+462,자포코일,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/046201.png,588,33,0
+463,내룸벨트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/046301.png,589,33,0
+464,거대코뿌리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/046401.png,590,33,0
+465,덩쿠림보,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/046501.png,591,33,0
+466,에레키블,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/046601.png,592,33,0
+467,마그마번,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/046701.png,593,33,0
+468,토게키스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/046801.png,594,34,0
+469,메가자리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/046901.png,595,34,0
+470,리피아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047001.png,596,34,0
+471,글레이시아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047101.png,597,34,0
+472,글라이온,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047201.png,598,34,0
+473,맘모꾸리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047301.png,599,34,0
+474,폴리곤Z,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047401.png,600,34,0
+475,엘레이드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047501.png,601,34,0
+475,메가엘레이드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047502.png,602,34,1
+476,대코파스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047601.png,603,34,0
+477,야느와르몽,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047701.png,604,34,0
+478,눈여아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047801.png,605,34,0
+478,메가눈여아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047802.png,606,34,1
+479,로토무,로토무의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047901.png,607,34,0
+479,로토무,히트로토무,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047902.png,608,34,1
+479,로토무,워시로토무,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047903.png,609,34,2
+479,로토무,프로스트로토무,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047904.png,610,34,3
+479,로토무,스핀로토무,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047905.png,611,34,4
+479,로토무,커트로토무,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/047906.png,612,35,5
+480,유크시,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048001.png,613,35,0
+481,엠라이트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048101.png,614,35,0
+482,아그놈,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048201.png,615,35,0
+483,디아루가,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048301.png,616,35,0
+483,디아루가,오리진폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048302.png,617,35,1
+484,펄기아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048401.png,618,35,0
+484,펄기아,오리진폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048402.png,619,35,1
+485,히드런,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048501.png,620,35,0
+485,메가히드런,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048502.png,621,35,1
+486,레지기가스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048601.png,622,35,0
+487,기라티나,어나더폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048701.png,623,35,0
+487,기라티나,오리진폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048702.png,624,35,1
+488,크레세리아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048801.png,625,35,0
+489,피오네,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/048901.png,626,35,0
+490,마나피,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049001.png,627,35,0
+491,다크라이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049101.png,628,35,0
+491,메가다크라이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049102.png,629,35,1
+492,쉐이미,랜드폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049201.png,630,36,0
+492,쉐이미,스카이폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049202.png,631,36,1
+493,아르세우스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049301.png,632,36,0
+494,비크티니,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049401.png,633,36,0
+495,주리비얀,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049501.png,634,36,0
+496,샤비,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049601.png,635,36,0
+497,샤로다,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049701.png,636,36,0
+498,뚜꾸리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049801.png,637,36,0
+499,차오꿀,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/049901.png,638,36,0
+500,염무왕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050001.png,639,36,0
+500,메가염무왕,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050002.png,640,36,1
+501,수댕이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050101.png,641,36,0
+502,쌍검자비,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050201.png,642,36,0
+503,대검귀,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050301.png,643,36,0
+503,대검귀,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050302.png,644,36,1
+504,보르쥐,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050401.png,645,36,0
+505,보르그,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050501.png,646,36,0
+506,요테리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050601.png,647,36,0
+507,하데리어,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050701.png,648,37,0
+508,바랜드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050801.png,649,37,0
+509,쌔비냥,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/050901.png,650,37,0
+510,레파르다스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/051001.png,651,37,0
+511,야나프,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/051101.png,652,37,0
+512,야나키,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/051201.png,653,37,0
+513,바오프,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/051301.png,654,37,0
+514,바오키,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/051401.png,655,37,0
+515,앗차프,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/051501.png,656,37,0
+516,앗차키,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/051601.png,657,37,0
+517,몽나,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/051701.png,658,37,0
+518,몽얌나,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/051801.png,659,37,0
+519,콩둘기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/051901.png,660,37,0
+520,유토브,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/052001.png,661,37,0
+521,켄호로우,수컷의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/052101.png,662,37,0
+521,켄호로우,암컷의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/052102.png,663,37,1
+522,줄뮤마,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/052201.png,664,37,0
+523,제브라이카,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/052301.png,665,37,0
+524,단굴,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/052401.png,666,38,0
+525,암트르,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/052501.png,667,38,0
+526,기가이어스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/052601.png,668,38,0
+527,또르박쥐,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/052701.png,669,38,0
+528,맘박쥐,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/052801.png,670,38,0
+529,두더류,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/052901.png,671,38,0
+530,몰드류,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053001.png,672,38,0
+530,메가몰드류,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053002.png,673,38,1
+531,다부니,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053101.png,674,38,0
+531,메가다부니,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053102.png,675,38,1
+532,으랏차,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053201.png,676,38,0
+533,토쇠골,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053301.png,677,38,0
+534,노보청,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053401.png,678,38,0
+535,동챙이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053501.png,679,38,0
+536,두까비,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053601.png,680,38,0
+537,두빅굴,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053701.png,681,38,0
+538,던지미,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053801.png,682,38,0
+539,타격귀,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/053901.png,683,38,0
+540,두르보,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054001.png,684,39,0
+541,두르쿤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054101.png,685,39,0
+542,모아머,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054201.png,686,39,0
+543,마디네,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054301.png,687,39,0
+544,휠구,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054401.png,688,39,0
+545,펜드라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054501.png,689,39,0
+545,메가펜드라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054502.png,690,39,1
+546,소미안,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054601.png,691,39,0
+547,엘풍,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054701.png,692,39,0
+548,치릴리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054801.png,693,39,0
+549,드레디어,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054901.png,694,39,0
+549,드레디어,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/054902.png,695,39,1
+550,배쓰나이,적색근의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055001.png,696,39,0
+550,배쓰나이,청색근의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055002.png,697,39,1
+550,배쓰나이,백색근의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055003.png,698,39,2
+551,깜눈크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055101.png,699,39,0
+552,악비르,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055201.png,700,39,0
+553,악비아르,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055301.png,701,39,0
+554,달막화,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055401.png,702,40,0
+554,달막화,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055402.png,703,40,1
+555,불비달마,노말모드,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055501.png,704,40,0
+555,불비달마,달마모드,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055502.png,705,40,1
+555,불비달마,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055503.png,706,40,2
+555,불비달마,가라르의 모습 / 달마모드,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055504.png,707,40,3
+556,마라카치,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055601.png,708,40,0
+557,돌살이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055701.png,709,40,0
+558,암팰리스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055801.png,710,40,0
+559,곤율랭,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/055901.png,711,40,0
+560,곤율거니,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056001.png,712,40,0
+560,메가곤율거니,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056002.png,713,40,1
+561,심보러,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056101.png,714,40,0
+562,데스마스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056201.png,715,40,0
+562,데스마스,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056202.png,716,40,1
+563,데스니칸,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056301.png,717,40,0
+564,프로토가,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056401.png,718,40,0
+565,늑골라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056501.png,719,40,0
+566,아켄,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056601.png,720,41,0
+567,아케오스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056701.png,721,41,0
+568,깨봉이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056801.png,722,41,0
+569,더스트나,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056901.png,723,41,0
+569,더스트나,거다이맥스의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/056902.png,724,41,1
+570,조로아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057001.png,725,41,0
+570,조로아,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057002.png,726,41,1
+571,조로아크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057101.png,727,41,0
+571,조로아크,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057102.png,728,41,1
+572,치라미,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057201.png,729,41,0
+573,치라치노,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057301.png,730,41,0
+574,고디탱,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057401.png,731,41,0
+575,고디보미,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057501.png,732,41,0
+576,고디모아젤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057601.png,733,41,0
+577,유니란,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057701.png,734,41,0
+578,듀란,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057801.png,735,41,0
+579,란쿨루스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/057901.png,736,41,0
+580,꼬지보리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058001.png,737,41,0
+581,스완나,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058101.png,738,42,0
+582,바닐프티,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058201.png,739,42,0
+583,바닐리치,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058301.png,740,42,0
+584,배바닐라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058401.png,741,42,0
+585,사철록,봄의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058501.png,742,42,0
+585,사철록,여름의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058502.png,743,42,1
+585,사철록,가을의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058503.png,744,42,2
+585,사철록,겨울의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058504.png,745,42,3
+586,바라철록,봄의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058601.png,746,42,0
+586,바라철록,여름의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058602.png,747,42,1
+586,바라철록,가을의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058603.png,748,42,2
+586,바라철록,겨울의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058604.png,749,42,3
+587,에몽가,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058701.png,750,42,0
+588,딱정곤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058801.png,751,42,0
+589,슈바르고,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/058901.png,752,42,0
+590,깜놀버슬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059001.png,753,42,0
+591,뽀록나,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059101.png,754,42,0
+592,탱그릴,수컷의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059201.png,755,42,0
+592,탱그릴,암컷의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059202.png,756,43,1
+593,탱탱겔,수컷의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059301.png,757,43,0
+593,탱탱겔,암컷의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059302.png,758,43,1
+594,맘복치,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059401.png,759,43,0
+595,파쪼옥,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059501.png,760,43,0
+596,전툴라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059601.png,761,43,0
+597,철시드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059701.png,762,43,0
+598,너트령,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059801.png,763,43,0
+599,기어르,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/059901.png,764,43,0
+600,기기어르,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060001.png,765,43,0
+601,기기기어르,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060101.png,766,43,0
+602,저리어,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060201.png,767,43,0
+603,저리릴,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060301.png,768,43,0
+604,저리더프,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060401.png,769,43,0
+604,메가저리더프,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060402.png,770,43,1
+605,리그레,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060501.png,771,43,0
+606,벰크,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060601.png,772,43,0
+607,불켜미,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060701.png,773,43,0
+608,램프라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060801.png,774,44,0
+609,샹델라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060901.png,775,44,0
+609,메가샹델라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/060902.png,776,44,1
+610,터검니,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/061001.png,777,44,0
+611,액슨도,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/061101.png,778,44,0
+612,액스라이즈,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/061201.png,779,44,0
+613,코고미,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/061301.png,780,44,0
+614,툰베어,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/061401.png,781,44,0
+615,프리지오,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/061501.png,782,44,0
+616,쪼마리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/061601.png,783,44,0
+617,어지리더,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/061701.png,784,44,0
+618,메더,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/061801.png,785,44,0
+618,메더,가라르의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/061802.png,786,44,1
+619,비조푸,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/061901.png,787,44,0
+620,비조도,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062001.png,788,44,0
+621,크리만,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062101.png,789,44,0
+622,골비람,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062201.png,790,44,0
+623,골루그,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062301.png,791,44,0
+623,메가골루그,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062302.png,792,45,1
+624,자망칼,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062401.png,793,45,0
+625,절각참,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062501.png,794,45,0
+626,버프론,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062601.png,795,45,0
+627,수리둥보,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062701.png,796,45,0
+628,워글,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062801.png,797,45,0
+628,워글,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062802.png,798,45,1
+629,벌차이,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/062901.png,799,45,0
+630,버랜지나,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/063001.png,800,45,0
+631,앤티골,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/063101.png,801,45,0
+632,아이앤트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/063201.png,802,45,0
+633,모노두,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/063301.png,803,45,0
+634,디헤드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/063401.png,804,45,0
+635,삼삼드래,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/063501.png,805,45,0
+636,활화르바,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/063601.png,806,45,0
+637,불카모스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/063701.png,807,45,0
+638,코바르온,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/063801.png,808,45,0
+639,테라키온,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/063901.png,809,45,0
+640,비리디온,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064001.png,810,46,0
+641,토네로스,화신폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064101.png,811,46,0
+641,토네로스,영물폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064102.png,812,46,1
+642,볼트로스,화신폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064201.png,813,46,0
+642,볼트로스,영물폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064202.png,814,46,1
+643,레시라무,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064301.png,815,46,0
+644,제크로무,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064401.png,816,46,0
+645,랜드로스,화신폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064501.png,817,46,0
+645,랜드로스,영물폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064502.png,818,46,1
+646,큐레무,큐레무의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064601.png,819,46,0
+646,큐레무,화이트큐레무,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064602.png,820,46,1
+646,큐레무,블랙큐레무,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064603.png,821,46,2
+647,케르디오,평상시 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064701.png,822,46,0
+647,케르디오,각오의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064702.png,823,46,1
+648,메로엣타,보이스폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064801.png,824,46,0
+648,메로엣타,스텝폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064802.png,825,46,1
+649,게노세크트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/064901.png,826,46,0
+650,도치마론,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065001.png,827,46,0
+651,도치보구,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065101.png,828,47,0
+652,브리가론,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065201.png,829,47,0
+652,메가브리가론,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065202.png,830,47,1
+653,푸호꼬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065301.png,831,47,0
+654,테르나,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065401.png,832,47,0
+655,마폭시,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065501.png,833,47,0
+655,메가마폭시,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065502.png,834,47,1
+656,개구마르,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065601.png,835,47,0
+657,개굴반장,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065701.png,836,47,0
+658,개굴닌자,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065801.png,837,47,0
+658,메가개굴닌자,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065802.png,838,47,1
+659,파르빗,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/065901.png,839,47,0
+660,파르토,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066001.png,840,47,0
+661,화살꼬빈,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066101.png,841,47,0
+662,불화살빈,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066201.png,842,47,0
+663,파이어로,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066301.png,843,47,0
+664,분이벌레,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066401.png,844,47,0
+665,분떠도리,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066501.png,845,47,0
+666,비비용,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066601.png,846,48,0
+667,레오꼬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066701.png,847,48,0
+668,화염레오,수컷의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066801.png,848,48,0
+668,화염레오,암컷의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066802.png,849,48,1
+668,메가화염레오,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066803.png,850,48,2
+669,플라베베,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/066901.png,851,48,0
+670,플라엣테,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067001.png,852,48,0
+670,플라엣테,영원의 꽃,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067002.png,853,48,1
+670,메가플라엣테,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067003.png,854,48,2
+671,플라제스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067101.png,855,48,0
+672,메이클,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067201.png,856,48,0
+673,고고트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067301.png,857,48,0
+674,판짱,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067401.png,858,48,0
+675,부란다,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067501.png,859,48,0
+676,트리미앙,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067601.png,860,48,0
+677,냐스퍼,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067701.png,861,48,0
+678,냐오닉스,수컷의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067801.png,862,48,0
+678,냐오닉스,암컷의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067802.png,863,48,1
+678,메가냐오닉스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067803.png,864,49,2
+679,단칼빙,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/067901.png,865,49,0
+680,쌍검킬,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068001.png,866,49,0
+681,킬가르도,실드폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068101.png,867,49,0
+681,킬가르도,블레이드폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068102.png,868,49,1
+682,슈쁘,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068201.png,869,49,0
+683,프레프티르,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068301.png,870,49,0
+684,나룸퍼프,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068401.png,871,49,0
+685,나루림,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068501.png,872,49,0
+686,오케이징,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068601.png,873,49,0
+687,칼라마네로,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068701.png,874,49,0
+687,메가칼라마네로,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068702.png,875,49,1
+688,거북손손,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068801.png,876,49,0
+689,거북손데스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068901.png,877,49,0
+689,메가거북손데스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/068902.png,878,49,1
+690,수레기,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/069001.png,879,49,0
+691,드래캄,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/069101.png,880,49,0
+691,메가드래캄,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/069102.png,881,49,1
+692,완철포,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/069201.png,882,50,0
+693,블로스터,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/069301.png,883,50,0
+694,목도리키텔,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/069401.png,884,50,0
+695,일레도리자드,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/069501.png,885,50,0
+696,티고라스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/069601.png,886,50,0
+697,견고라스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/069701.png,887,50,0
+698,아마루스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/069801.png,888,50,0
+699,아마루르가,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/069901.png,889,50,0
+700,님피아,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070001.png,890,50,0
+701,루차불,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070101.png,891,50,0
+701,메가루차불,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070102.png,892,50,1
+702,데덴네,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070201.png,893,50,0
+703,멜리시,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070301.png,894,50,0
+704,미끄메라,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070401.png,895,50,0
+705,미끄네일,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070501.png,896,50,0
+705,미끄네일,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070502.png,897,50,1
+706,미끄래곤,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070601.png,898,50,0
+706,미끄래곤,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070602.png,899,50,1
+707,클레피,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070701.png,900,51,0
+708,나목령,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070801.png,901,51,0
+709,대로트,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/070901.png,902,51,0
+710,호바귀,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071001.png,903,51,0
+711,펌킨인,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071101.png,904,51,0
+712,꽁어름,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071201.png,905,51,0
+713,크레베이스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071301.png,906,51,0
+713,크레베이스,히스이의 모습,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071302.png,907,51,1
+714,음뱃,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071401.png,908,51,0
+715,음번,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071501.png,909,51,0
+716,제르네아스,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071601.png,910,51,0
+717,이벨타르,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071701.png,911,51,0
+718,지가르데,50%폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071801.png,912,51,0
+718,지가르데,10%폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071802.png,913,51,1
+718,지가르데,퍼펙트폼,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071803.png,914,51,2
+718,메가지가르데,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071804.png,915,51,3
+719,디안시,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071901.png,916,51,0
+719,메가디안시,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/071902.png,917,51,1
+720,후파,굴레에 빠진 후파,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/072001.png,918,52,0
+720,후파,굴레를 벗어난 후파,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/072002.png,919,52,1
+721,볼케니온,,https://data1.pokemonkorea.co.kr/newdata/pokedex/mid/072101.png,920,52,0

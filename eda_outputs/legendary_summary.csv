@@ -1,0 +1,5 @@
+﻿,Total,Total,Total,Speed,Speed,Speed,Attack,Attack,Attack,Defense,Defense,Defense
+,count,mean,median,count,mean,median,count,mean,median,count,mean,median
+Legendary,,,,,,,,,,,,
+False,675,404.2,410.0,675,63.7,60.0,675,72.9,70.0,675,68.6,65.0
+True,46,620.2,600.0,46,95.6,99.0,46,108.2,102.5,46,102.0,100.0

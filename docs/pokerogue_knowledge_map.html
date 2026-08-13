@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PokeRogue 지식 지도</title>
+</head>
+<body>
+<style>
+  :root {
+    --paper: #F7F8FA;
+    --card: #FFFFFF;
+    --ink: #1B2130;
+    --muted: #5D6678;
+    --line: #E2E5EC;
+    --accent: #C8323F;
+    --accent-soft: #FBEDEE;
+    --blue: #2E6DA8;
+    --blue-soft: #EDF3F9;
+    --ok: #2E7D4F;
+    --ok-soft: #EAF4EE;
+    --warn: #B26A00;
+    --warn-soft: #FBF3E4;
+    --code-bg: #F0F2F6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #12151C;
+      --card: #1A1E28;
+      --ink: #E7EAF1;
+      --muted: #97A0B3;
+      --line: #2A3040;
+      --accent: #E25764;
+      --accent-soft: #33202482;
+      --blue: #6EA8DF;
+      --blue-soft: #1D2A3A;
+      --ok: #58B384;
+      --ok-soft: #1C2E24;
+      --warn: #D79A3D;
+      --warn-soft: #33291680;
+      --code-bg: #232837;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #12151C;
+    --card: #1A1E28;
+    --ink: #E7EAF1;
+    --muted: #97A0B3;
+    --line: #2A3040;
+    --accent: #E25764;
+    --accent-soft: #33202482;
+    --blue: #6EA8DF;
+    --blue-soft: #1D2A3A;
+    --ok: #58B384;
+    --ok-soft: #1C2E24;
+    --warn: #D79A3D;
+    --warn-soft: #33291680;
+    --code-bg: #232837;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", -apple-system, "Segoe UI", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 48px 24px 96px; }
+  .prose { max-width: 70ch; }
+
+  .eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: 34px;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    margin: 8px 0 12px;
+    text-wrap: balance;
+  }
+  h2 {
+    font-size: 22px;
+    letter-spacing: -0.01em;
+    margin: 0 0 6px;
+    text-wrap: balance;
+  }
+  h3 { font-size: 16.5px; margin: 0 0 8px; }
+  .lede { color: var(--muted); font-size: 16px; max-width: 70ch; margin: 0; }
+  section { margin-top: 64px; }
+  .sec-head { border-bottom: 2px solid var(--ink); padding-bottom: 10px; margin-bottom: 20px; }
+  .sec-head p { margin: 4px 0 0; color: var(--muted); max-width: 76ch; }
+
+  code, .mono {
+    font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    font-size: 0.88em;
+  }
+  code { background: var(--code-bg); border-radius: 4px; padding: 1px 5px; }
+  .formula {
+    background: var(--code-bg);
+    border-left: 3px solid var(--blue);
+    border-radius: 0 6px 6px 0;
+    padding: 10px 14px;
+    font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    font-size: 13.5px;
+    overflow-x: auto;
+    white-space: nowrap;
+    margin: 8px 0;
+  }
+  .formula b { color: var(--blue); font-weight: 600; }
+
+  /* 규모 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+  .tile { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+  .tile .n { font-size: 24px; font-weight: 750; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  .tile .l { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+
+  /* 판정 칩 */
+  .chip {
+    display: inline-block; border-radius: 99px; padding: 1px 10px;
+    font-size: 12px; font-weight: 700; white-space: nowrap;
+  }
+  .chip.ok   { background: var(--ok-soft);   color: var(--ok); }
+  .chip.warn { background: var(--warn-soft); color: var(--warn); }
+  .chip.info { background: var(--blue-soft); color: var(--blue); }
+
+  /* 테이블 */
+  .tablebox { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+  table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+  th {
+    text-align: left; font-size: 11.5px; letter-spacing: 0.07em; text-transform: uppercase;
+    color: var(--muted); font-weight: 700; padding: 10px 14px; border-bottom: 2px solid var(--line);
+    white-space: nowrap;
+  }
+  td { padding: 8px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .dim { color: var(--muted); }
+  .up { color: var(--ok); font-weight: 600; }
+  .down { color: var(--accent); font-weight: 600; }
+
+  /* 교차 맵 3분할 */
+  .crossmap { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+  .cm-col { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .cm-col.hl { border-top: 3px solid var(--accent); }
+  .cm-col.b1 { border-top: 3px solid var(--blue); }
+  .cm-col.b2 { border-top: 3px solid var(--ok); }
+  .cm-col h3 { font-size: 14px; letter-spacing: 0.02em; }
+  .cm-col ul { margin: 8px 0 0; padding-left: 18px; }
+  .cm-col li { margin: 4px 0; font-size: 13.5px; }
+  .cm-col .sub { color: var(--muted); font-size: 12.5px; }
+
+  /* 데미지 파이프라인 */
+  .pipe { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 12px 0 4px; }
+  .pipe .stage {
+    background: var(--card); border: 1px solid var(--line); border-radius: 6px;
+    padding: 4px 10px; font-size: 12.5px; white-space: nowrap;
+    font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  }
+  .pipe .stage.base { background: var(--blue-soft); border-color: var(--blue); color: var(--blue); font-weight: 700; }
+  .pipe .x { color: var(--muted); font-size: 12px; }
+
+  .cardgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  .fcard { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .fcard h3 { font-size: 14px; margin-bottom: 6px; }
+  .fcard p { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+  .fcard .formula { margin: 6px 0 0; }
+
+  .note {
+    background: var(--accent-soft); border-left: 3px solid var(--accent);
+    border-radius: 0 6px 6px 0; padding: 10px 14px; font-size: 13.5px; margin: 10px 0;
+  }
+  .note.blue { background: var(--blue-soft); border-left-color: var(--blue); }
+
+  a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .foot { margin-top: 72px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; }
+  .pri {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--ink); color: var(--paper); font-size: 12px; font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+</style>
+
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">조사 레포트 · 2026-08-13</div>
+    <h1>PokeRogue 지식 지도</h1>
+    <p class="lede">
+      브라우저 로그라이트 팬게임 <a href="https://github.com/pagefaultgames/pokerogue">pagefaultgames/pokerogue</a>(beta 브랜치)를
+      스파스 클론으로 받아 소스 코드를 직접 읽고, 게임이 보유한 데이터 도메인·컬럼·전투 공식을 전수 조사했다.
+      이어서 우리 승부 예측 프로젝트의 데이터(<code>Pokemon.csv</code> 800행, <code>final_pokemon.csv</code> 697행,
+      combat 38,054건, 파생변수 22종, 모델 피처 11종)와 개체 단위로 전수 대조해 교차점과 비교차점을 판정했다.
+    </p>
+  </header>
+
+  <!-- ═══════════════ 1. 규모 ═══════════════ -->
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">1 · 규모</div>
+      <h2>PokeRogue가 코드로 보유한 지식의 총량</h2>
+      <p>모두 TypeScript 소스에서 직접 집계한 수치다. 종족 수가 1,084인 이유는 리전폼(알로라·가라르·히스이·팔데아)을 별도 종으로 등록하기 때문이다.</p>
+    </div>
+    <div class="tiles">
+      <div class="tile"><div class="n">1,084</div><div class="l">종족 (PokemonSpecies)</div></div>
+      <div class="tile"><div class="n">609</div><div class="l">추가 폼 (메가·거다이 등)</div></div>
+      <div class="tile"><div class="n">954</div><div class="l">기술 (공격 682 · 변화 272)</div></div>
+      <div class="tile"><div class="n">319</div><div class="l">특성 (조합식 AbAttr 구현)</div></div>
+      <div class="tile"><div class="n">117</div><div class="l">아이템 종류 (modifier)</div></div>
+      <div class="tile"><div class="n">268</div><div class="l">트레이너 유형</div></div>
+      <div class="tile"><div class="n">25</div><div class="l">성격 (±10% 보정)</div></div>
+      <div class="tile"><div class="n">9 + 4</div><div class="l">날씨 + 필드(터레인)</div></div>
+      <div class="tile"><div class="n">28</div><div class="l">아레나 태그 (설치기 등)</div></div>
+      <div class="tile"><div class="n">95</div><div class="l">배틀러 태그 (개체 상태)</div></div>
+      <div class="tile"><div class="n">35</div><div class="l">바이옴 (서식지 그래프)</div></div>
+      <div class="tile"><div class="n">15</div><div class="l">진화 조건 종류</div></div>
+      <div class="tile"><div class="n">11</div><div class="l">챌린지 모드</div></div>
+      <div class="tile"><div class="n">31</div><div class="l">신비한 만남 이벤트</div></div>
+      <div class="tile"><div class="n">20 / 21</div><div class="l">기술 타깃 / 기술 플래그</div></div>
+      <div class="tile"><div class="n">6</div><div class="l">경험치 성장 곡선</div></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ 2. 교차 검증 스코어보드 ═══════════════ -->
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">2 · 교차 검증</div>
+      <h2>우리 데이터 vs PokeRogue — 개체 단위 전수 대조 결과</h2>
+      <p>우리 base form 721종 전부를 이름 정규화로 100% 매칭한 뒤 필드별로 대조했다. 아래 판정은 전부 저장소에 포함된 검증 스크립트의 실행 결과다.</p>
+    </div>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>대조 항목</th><th>표본</th><th>판정</th><th>내용</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><b>타입 상성표</b></td><td class="num">18×18 = 324쌍</td>
+            <td><span class="chip ok">완전 일치</span></td>
+            <td>우리 <code>domain.py TYPE_MULTIPLIERS</code> vs <code>type.ts</code> — 불일치 0건. 우리 타입 규칙은 현행 세대 기준으로 정확하다.</td>
+          </tr>
+          <tr>
+            <td><b>타입 배정</b></td><td class="num">721종</td>
+            <td><span class="chip ok">완전 일치</span></td>
+            <td>Type 1/Type 2 조합 불일치 0건 (페어리 소급 반영 포함).</td>
+          </tr>
+          <tr>
+            <td><b>키·몸무게</b></td><td class="num">697종</td>
+            <td><span class="chip ok">완전 일치</span></td>
+            <td><code>final_pokemon.csv</code>(dm/hg) vs PokeRogue(m/kg) — 단위 10배 환산 후 불일치 0건.</td>
+          </tr>
+          <tr>
+            <td><b>종족값 6항목</b></td><td class="num">721종</td>
+            <td><span class="chip warn">26종 차이</span></td>
+            <td>우리 CSV는 <b>6세대 시점</b> 스냅샷. 7세대에서 25종이 상향, 9세대에서 크레세리아가 하향됐다. 상세는 §5.</td>
+          </tr>
+          <tr>
+            <td><b>전설 분류</b></td><td class="num">721종</td>
+            <td><span class="chip warn">6종 차이</span></td>
+            <td>우리는 단일 <code>Legendary</code> bool, PokeRogue는 준전설 63 · 전설 25 · 환상 23의 3분류.
+            뮤·세레비·피오네·마나피·게노세크트(환상)와 크레세리아(준전설)가 우리 데이터에선 False.</td>
+          </tr>
+          <tr>
+            <td><b>base_experience</b></td><td class="num">697종</td>
+            <td><span class="chip warn">81.2% 일치</span></td>
+            <td>131종 상이 — 세대별 기초 경험치 리밸런스 때문. 피처로 쓴다면 어느 세대 기준인지 명시가 필요하다.</td>
+          </tr>
+          <tr>
+            <td><b>특성 면역 규칙</b></td><td class="num">32개 매핑</td>
+            <td><span class="chip warn">부분 겹침</span></td>
+            <td>우리 <code>IMMUNITY_ABILITIES</code>는 5타입 12특성(무효만). PokeRogue는 무효 외에 <b>반감·역흡수·강화</b>까지 32개 매핑. 상세는 §5.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ═══════════════ 3. 교차점 지도 ═══════════════ -->
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">3 · 교차점 지도</div>
+      <h2>겹치는 것 · 그들만 있는 것 · 우리만 있는 것</h2>
+    </div>
+    <div class="crossmap">
+      <div class="cm-col b1">
+        <h3>◐ 겹침 — 양쪽 다 보유</h3>
+        <div class="sub">서로 검증·보정에 쓸 수 있는 영역</div>
+        <ul>
+          <li>타입 2슬롯 + 18타입 상성표</li>
+          <li>종족값 6항목 + 합계 (세대 차이 26종)</li>
+          <li>세대(Generation) 구분</li>
+          <li>키·몸무게 (완전 일치)</li>
+          <li>기초 경험치 (81% 일치)</li>
+          <li>특성 보유 목록 <span class="sub">(우리: PokeAPI CSV / 그들: slot 1·2·숨겨진 특성 + 패시브)</span></li>
+          <li>전설 여부 <span class="sub">(우리 1-bool vs 3분류)</span></li>
+          <li>한국어 이름 <span class="sub">(우리: 팬덤 위키 조인 / 그들: pokerogue-locales 서브모듈)</span></li>
+        </ul>
+      </div>
+      <div class="cm-col hl">
+        <h3>● PokeRogue에만 — 가져올 지식</h3>
+        <div class="sub">우리 컬럼에 없는 게임 지식</div>
+        <ul>
+          <li><b>기술 954종</b> — 위력·명중·PP·분류·우선도·부가효과 확률·타깃·플래그</li>
+          <li><b>전투 공식 전체</b> — 데미지·실능치·명중·급소·스탯 랭크 (§4)</li>
+          <li><b>AI 판단 공식</b> — 매치업 스코어, 기술 점수, SMART 선택 로직</li>
+          <li>성격 25종 ±10%, 개체값 0–31, 스탯 랭크 ±6</li>
+          <li>상태이상 수치 (독 1/8 · 맹독 n/16 · 화상 1/16 · 마비 등)</li>
+          <li>날씨·필드·설치기(스텔스록 등)·스크린 배율</li>
+          <li>포획률·기초 친밀도·성장 곡선·성비(<code>malePercent</code>)</li>
+          <li><b>starterCost 1–10</b> — 572종의 인간 평가 실전 티어</li>
+          <li>진화 체인 + 조건 15종, 폼체인지 트리거</li>
+          <li>합체(스플라이서)·테라스탈·패시브 특성 등 로그라이트 확장</li>
+        </ul>
+      </div>
+      <div class="cm-col b2">
+        <h3>○ 우리에게만 — 역방향 자산</h3>
+        <div class="sub">PokeRogue가 갖지 못한 것</div>
+        <ul>
+          <li><b>승패 라벨 38,054건</b> — 그들의 규칙은 결과 데이터가 아니다. 통계적 검증은 우리만 가능</li>
+          <li>파생변수 22종 <span class="sub">(백분위·배분 비율·전략 클래스)</span></li>
+          <li>확률 모델 + 보정(calibration) + A/B 대칭화</li>
+          <li>생물학 관점 EDA 문서</li>
+          <li>포켓몬코리아 공식 이미지 자산 매핑</li>
+          <li>PyQt6 데스크톱 예측 앱</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ 4. 공식 원장 ═══════════════ -->
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">4 · 공식 원장</div>
+      <h2>코드에서 추출한 전투 수학 전량</h2>
+      <p>모든 공식은 소스 원문에서 옮겼다 (<code>src/field/pokemon.ts</code>, <code>src/data/weather.ts</code>, <code>src/phases/*.ts</code>, <code>docs/enemy-ai.md</code>).</p>
+    </div>
+
+    <h3>데미지 계산 — 기본식과 11단 배율 체인</h3>
+    <div class="formula">baseDamage = (2·Level/5 + 2) × Power × <b>Atk/Def</b> / 50 + 2</div>
+    <div class="pipe">
+      <span class="stage base">baseDamage</span><span class="x">×</span>
+      <span class="stage">복수타깃 0.75</span><span class="x">×</span>
+      <span class="stage">멀티스트라이크</span><span class="x">×</span>
+      <span class="stage">날씨 1.5/0.5</span><span class="x">×</span>
+      <span class="stage">글레이브러시 2</span><span class="x">×</span>
+      <span class="stage">급소 1.5</span><span class="x">×</span>
+      <span class="stage">난수 0.85–1.00</span><span class="x">×</span>
+      <span class="stage">자속 1.5 (테라 max 2.25)</span><span class="x">×</span>
+      <span class="stage">타입 상성 0–8</span><span class="x">×</span>
+      <span class="stage">화상 0.5</span><span class="x">×</span>
+      <span class="stage">스크린 0.5</span><span class="x">×</span>
+      <span class="stage">태그 2 (구멍파기 피격 등)</span>
+    </div>
+    <p class="dim prose">핵심: 데미지는 공격·방어의 <b>차(差)가 아니라 비(比)</b>에 선형이다. 난수 폭 15%와 급소 1/24 확률 때문에 동일 매치업도 결과가 갈린다 — 예측 정확도의 이론적 상한이 100% 미만인 구조적 근거.</p>
+
+    <div class="cardgrid" style="margin-top:16px">
+      <div class="fcard">
+        <h3>실능치 (레벨 반영)</h3>
+        <div class="formula">stat = ⌊(2·Base + IV)·Lv/100⌋ + 5</div>
+        <div class="formula">HP = ⌊(2·Base + IV)·Lv/100⌋ + Lv + 10</div>
+        <p>성격 보정 ±10% 적용. IV는 0–31. 합체(스플라이서) 시 두 종 평균의 올림.</p>
+      </div>
+      <div class="fcard">
+        <h3>스탯 랭크 배율</h3>
+        <div class="formula">mult = max(2, 2+s) / max(2, 2−s)  · cap ×4</div>
+        <p>s ∈ [−6, +6]. 급소 시 공격자의 음수 랭크·방어자의 양수 랭크 무시.</p>
+      </div>
+      <div class="fcard">
+        <h3>명중률</h3>
+        <div class="formula">acc = (3 + min(accStage − evaStage, 6)) / 3</div>
+        <p>명중·회피 랭크 차 기반. 일격기(OHKO)는 별도 규칙.</p>
+      </div>
+      <div class="fcard">
+        <h3>급소</h3>
+        <div class="formula">P(crit) = 1/[24, 8, 2, 1][critStage]  · dmg ×1.5</div>
+        <p>급소는 스크린을 관통하고 불리한 랭크를 무시한다.</p>
+      </div>
+      <div class="fcard">
+        <h3>상태이상 (로그라이트 조정 포함)</h3>
+        <div class="formula">독 1/8 · 맹독 n/16 · 화상 1/16 (물리 ×0.5)</div>
+        <div class="formula">마비: Spd ×0.5, 풀파라 1/8 (본가 1/4에서 완화)</div>
+        <div class="formula">수면 2–3턴 · 빙결 매행동 1/4 해동</div>
+        <p>마비 풀파라 확률이 본가와 다르다 — 게임 균형을 위한 의도적 변경.</p>
+      </div>
+      <div class="fcard">
+        <h3>날씨 · 필드</h3>
+        <div class="formula">쾌청: 불꽃 ×1.5 물 ×0.5 · 비: 반대</div>
+        <div class="formula">모래바람: 바위 SpDef ×1.5 · 눈: 얼음 Def ×1.5</div>
+        <div class="formula">일렉트릭/그래스/사이코 필드: 해당 타입 ×1.3</div>
+        <p>모래바람 칩뎀은 땅·바위·강철 면역, 싸라기눈은 얼음 면역.</p>
+      </div>
+      <div class="fcard">
+        <h3>포획 (6세대 공식 이식)</h3>
+        <div class="formula">X = (3M−2H)/3M × rate × ball × status</div>
+        <div class="formula">P(shake) = 65536 / (255/X)^0.1875</div>
+        <p>상태이상 배율: 독·마비·화상 1.5 / 수면·빙결 2.5. 볼 배율 1–3.</p>
+      </div>
+      <div class="fcard">
+        <h3>적 레벨 스케일 (웨이브 w)</h3>
+        <div class="formula">level = 1 + w/2 + (w/25)²  · 보스 ×1.2</div>
+        <p>성비 판정: <code>(id % 256) × 0.390625 &lt; malePercent</code> — ID 기반 결정론.</p>
+      </div>
+      <div class="fcard">
+        <h3>AI 매치업 스코어 (교체 판단)</h3>
+        <div class="formula">MUScore = (atkScore + defScore) × hpDiffRatio</div>
+        <p>atkScore = 기술별 상성×자속 1.5의 평균 · defScore = 피격 상성 역수(cap 4) ·
+        스피드 우위 시 ×1.25. 보스 트레이너는 현재 개체의 2배(일반 3배) 점수면 교체.</p>
+      </div>
+      <div class="fcard">
+        <h3>AI 기술 선택</h3>
+        <div class="formula">attackScore = typeMult(±2) × statMult(1–2) + ⌊Power/5⌋</div>
+        <p>점수순 정렬 후 SMART(트레이너·보스)는 인접 점수 비율로, SMART_RANDOM(야생)은 5/8 확률로 상위 기술 선택.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ 5. 차이 상세 ═══════════════ -->
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">5 · 차이 상세</div>
+      <h2>대조에서 드러난 실제 차이 목록</h2>
+    </div>
+
+    <h3>종족값이 다른 26종 — 우리 CSV(6세대) vs PokeRogue(9세대 현행)</h3>
+    <p class="dim prose">25종은 7세대(썬·문)에서 공식 상향된 목록과 정확히 일치하고, 크레세리아만 9세대 하향이다.
+    combat 데이터가 6세대 종족값으로 시뮬레이션된 것이라면 학습에는 현 상태가 정합적이며, 현행 세대 예측기를 만들 때만 보정하면 된다.</p>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>종</th><th>변경 항목</th><th class="num">우리 (6세대)</th><th class="num">PokeRogue (현행)</th><th>변경 세대</th></tr></thead>
+        <tbody>
+          <tr><td>아보크</td><td>공격</td><td class="num">85</td><td class="num up">95</td><td>7세대 ↑</td></tr>
+          <tr><td>닥트리오</td><td>공격</td><td class="num">80</td><td class="num up">100</td><td>7세대 ↑</td></tr>
+          <tr><td>파오리</td><td>공격</td><td class="num">65</td><td class="num up">90</td><td>7세대 ↑</td></tr>
+          <tr><td>두트리오</td><td>스피드</td><td class="num">100</td><td class="num up">110</td><td>7세대 ↑</td></tr>
+          <tr><td>붐볼</td><td>스피드</td><td class="num">140</td><td class="num up">150</td><td>7세대 ↑</td></tr>
+          <tr><td>나시</td><td>특방</td><td class="num">65</td><td class="num up">75</td><td>7세대 ↑</td></tr>
+          <tr><td>야부엉</td><td>특공</td><td class="num">76</td><td class="num up">86</td><td>7세대 ↑</td></tr>
+          <tr><td>아리아도스</td><td>특방</td><td class="num">60</td><td class="num up">70</td><td>7세대 ↑</td></tr>
+          <tr><td>침바루</td><td>방어</td><td class="num">75</td><td class="num up">85</td><td>7세대 ↑</td></tr>
+          <tr><td>마그카르고</td><td>HP · 특공</td><td class="num">50 · 80</td><td class="num up">60 · 90</td><td>7세대 ↑</td></tr>
+          <tr><td>코산호</td><td>HP · 방어 · 특방</td><td class="num">55 · 85 · 85</td><td class="num up">65 · 95 · 95</td><td>7세대 ↑</td></tr>
+          <tr><td>만타인</td><td>HP</td><td class="num">65</td><td class="num up">85</td><td>7세대 ↑</td></tr>
+          <tr><td>스왈로</td><td>특공</td><td class="num">50</td><td class="num up">75</td><td>7세대 ↑</td></tr>
+          <tr><td>패리퍼</td><td>특공</td><td class="num">85</td><td class="num up">95</td><td>7세대 ↑</td></tr>
+          <tr><td>비나방</td><td>특공 · 스피드</td><td class="num">80 · 60</td><td class="num up">100 · 80</td><td>7세대 ↑</td></tr>
+          <tr><td>델케티</td><td>스피드</td><td class="num">70</td><td class="num up">90</td><td>7세대 ↑</td></tr>
+          <tr><td>볼비트</td><td>방어 · 특방</td><td class="num">55 · 75</td><td class="num up">75 · 85</td><td>7세대 ↑</td></tr>
+          <tr><td>네오비트</td><td>방어 · 특방</td><td class="num">55 · 75</td><td class="num up">75 · 85</td><td>7세대 ↑</td></tr>
+          <tr><td>루나톤</td><td>HP</td><td class="num">70</td><td class="num up">90</td><td>7세대 ↑</td></tr>
+          <tr><td>솔록</td><td>HP</td><td class="num">70</td><td class="num up">90</td><td>7세대 ↑</td></tr>
+          <tr><td>치렁</td><td>HP · 방어 · 특방</td><td class="num">65 · 70 · 80</td><td class="num up">75 · 80 · 90</td><td>7세대 ↑</td></tr>
+          <tr><td>또르박쥐</td><td>HP</td><td class="num">55</td><td class="num up">65</td><td>7세대 ↑</td></tr>
+          <tr><td>암팰리스</td><td>공격</td><td class="num">95</td><td class="num up">105</td><td>7세대 ↑</td></tr>
+          <tr><td>툰베어</td><td>공격</td><td class="num">110</td><td class="num up">130</td><td>7세대 ↑</td></tr>
+          <tr><td>프리지오</td><td>HP</td><td class="num">70</td><td class="num up">80</td><td>7세대 ↑</td></tr>
+          <tr><td>크레세리아</td><td>방어 · 특방</td><td class="num">120 · 130</td><td class="num down">110 · 120</td><td>9세대 ↓</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="dim" style="font-size:12.5px">참고: 대조 스크립트에서 킬가르도(Aegislash) 1건이 추가로 플래그되었으나, 우리 데이터의 기준 폼이 블레이드폼이어서 생긴 폼 매칭 아티팩트로 실제 차이가 아니다.</p>
+
+    <h3 style="margin-top:32px">특성 면역·내성 32매핑 — 우리 12개 대비 확장분</h3>
+    <p class="dim prose">우리 <code>IMMUNITY_ABILITIES</code>가 다루는 것은 <b>완전 무효 5타입</b>뿐이다. PokeRogue는 무효 시 부가효과(회복·랭크업)와 <b>반감·증폭</b>까지 구분한다. 승부 예측 피처 관점에서 의미 있는 것은 배율 자체다.</p>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>분류</th><th>특성</th><th>효과</th><th>우리 반영</th></tr></thead>
+        <tbody>
+          <tr><td rowspan="4">완전 무효</td><td>부유 · 흙먹기</td><td>땅 무효 (흙먹기는 +회복)</td><td><span class="chip ok">반영됨</span></td></tr>
+          <tr><td>축전 · 피뢰침 · 전기엔진</td><td>전기 무효 (+회복/특공↑/스피드↑)</td><td><span class="chip ok">반영됨</span></td></tr>
+          <tr><td>저수 · 마중물 · 건조피부</td><td>물 무효 (+회복/특공↑)</td><td><span class="chip ok">반영됨</span></td></tr>
+          <tr><td>타오르는불꽃 · 초식 · 노릇노릇바디</td><td>불꽃/풀 무효 (+강화/공격↑/방어↑↑)</td><td><span class="chip warn">노릇노릇바디 누락</span></td></tr>
+          <tr><td rowspan="4">반감</td><td>두꺼운지방</td><td>불꽃·얼음 ×0.5</td><td><span class="chip warn">미반영</span></td></tr>
+          <tr><td>내열 · 수포</td><td>불꽃 ×0.5</td><td><span class="chip warn">미반영</span></td></tr>
+          <tr><td>정화의소금</td><td>고스트 ×0.5</td><td><span class="chip warn">미반영</span></td></tr>
+          <tr><td>불가사의부적</td><td>효과 굉장 외 전부 무효</td><td><span class="chip warn">미반영</span></td></tr>
+          <tr><td>역효과</td><td>건조피부</td><td>물 흡수하지만 불꽃 <b>×1.25 증폭</b></td><td><span class="chip warn">증폭 미반영</span></td></tr>
+          <tr><td>면역 관통</td><td>배짱 · 심안</td><td>노말·격투가 고스트에 유효</td><td><span class="chip warn">미반영</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:32px">종족(PokemonSpecies) 스키마 — 우리 컬럼과의 필드 대응</h3>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>PokeRogue 필드</th><th>우리 대응 컬럼</th><th>비고</th></tr></thead>
+        <tbody>
+          <tr><td><code>type1 · type2</code></td><td><code>Type 1 · Type 2</code></td><td><span class="chip ok">일치</span> 721종 불일치 0</td></tr>
+          <tr><td><code>baseHp…baseSpd · baseTotal</code></td><td><code>HP…Speed · Total</code></td><td><span class="chip warn">26종 세대 차이</span></td></tr>
+          <tr><td><code>generation</code></td><td><code>Generation</code></td><td><span class="chip ok">일치</span> 단, 그들은 9세대까지</td></tr>
+          <tr><td><code>height(m) · weight(kg)</code></td><td><code>height(dm) · weight(hg)</code></td><td><span class="chip ok">단위 환산 후 일치</span></td></tr>
+          <tr><td><code>baseExp</code></td><td><code>base_experience</code></td><td><span class="chip warn">81.2% 일치</span></td></tr>
+          <tr><td><code>subLegendary/legendary/mythical</code></td><td><code>Legendary</code> (bool)</td><td><span class="chip warn">3분류 vs 1-bool · 6종 상이</span></td></tr>
+          <tr><td><code>ability1 · ability2 · abilityHidden</code></td><td><code>pokemon_abilities.csv</code></td><td><span class="chip info">양쪽 보유</span> 우리는 미조인 상태</td></tr>
+          <tr><td><code>catchRate · baseFriendship · growthRate · malePercent · genderDiffs</code></td><td>—</td><td><span class="chip info">그들만</span> 희소성·성장 프록시로 활용 가능</td></tr>
+          <tr><td><code>starterCost(1–10) · eggTier · passives</code></td><td>—</td><td><span class="chip info">그들만</span> 인간 평가 실전 티어 (572종, §6)</td></tr>
+          <tr><td><code>evolutions · levelMoves · tms · eggMoves</code></td><td>—</td><td><span class="chip info">그들만</span> 진화 체인·러닝셋</td></tr>
+          <tr><td>—</td><td><code>Name_ko · Image ·</code> 파생 22종</td><td><span class="chip info">우리만</span> 백분위·전략 클래스 등</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ═══════════════ 6. 활용 제안 ═══════════════ -->
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">6 · 활용 제안</div>
+      <h2>우리 모델에 이식할 수 있는 것 — 우선순위</h2>
+      <p>전부 규칙(사실)의 재구현이므로 AGPL 전염 없이 적용 가능하다. 각 항목은 기존 11개 피처를 유지한 채 추가하는 방식이라 A/B 비교가 깔끔하다.</p>
+    </div>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th></th><th>제안</th><th>근거 (PokeRogue 소스)</th><th>기대 효과</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><span class="pri">1</span></td>
+            <td><b>매치업 스코어 피처</b><br><span class="dim">atkScore·defScore 분리, 방어는 역수</span></td>
+            <td><code>getMatchupScore()</code> · <code>enemy-ai.md</code></td>
+            <td>현 <code>TypeAdvantage_diff</code>가 뭉개는 공/수 비대칭을 분리. 스피드 우위 ×1.25 상호작용 포함</td>
+          </tr>
+          <tr>
+            <td><span class="pri">2</span></td>
+            <td><b>log(Atk/Def) 비율 피처</b><br><span class="dim">물리·특수 각각, 교차 2방향</span></td>
+            <td>데미지식이 <code>Atk/Def</code>에 선형</td>
+            <td>차분 피처가 놓치는 스케일 효과 보정 (150/100 vs 250/200은 diff 동일, 데미지 20% 차이)</td>
+          </tr>
+          <tr>
+            <td><span class="pri">3</span></td>
+            <td><b>특성 배율 확장</b><br><span class="dim">무효 12개 → 반감·증폭 포함 32매핑</span></td>
+            <td><code>init-abilities.ts</code> AbAttr 목록</td>
+            <td>두꺼운지방·내열·건조피부 등 실전 승률에 직결되는 배율 반영. 데이터는 이미 보유(<code>pokemon_abilities.csv</code>)</td>
+          </tr>
+          <tr>
+            <td><span class="pri">4</span></td>
+            <td><b>starterCost 티어 라벨</b><br><span class="dim">1–10, 572종 → 진화 체인 전파</span></td>
+            <td><code>balance/species/*.ts</code></td>
+            <td>종족값과 독립적인 인간 평가 실전 강도. BST가 놓치는 배분·특성 가치를 압축</td>
+          </tr>
+          <tr>
+            <td><span class="pri">5</span></td>
+            <td><b>세대 보정 대응</b><br><span class="dim">26종 차이 문서화·이중 컬럼</span></td>
+            <td>§5 대조표</td>
+            <td>combat 라벨은 6세대 값 기준이므로 학습은 유지, 현행 세대 서비스 시에만 보정 적용</td>
+          </tr>
+          <tr>
+            <td><span class="pri">6</span></td>
+            <td><b>전설 3분류 채택</b><br><span class="dim">sub/legendary/mythical</span></td>
+            <td><code>pokemon-species.ts</code></td>
+            <td>뮤·마나피 등 6종 라벨 오류 수정 + 준전설/환상의 강도 차이 반영</td>
+          </tr>
+          <tr>
+            <td><span class="pri">7</span></td>
+            <td><b>예측 상한 명시</b><br><span class="dim">README 근거 보강</span></td>
+            <td>난수 0.85–1.00 · 급소 1/24 · 부가효과 확률</td>
+            <td>"확정 승률이 아니다"라는 기존 문구에 구조적 근거 제공</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note blue">
+      <b>보류 판단:</b> 기술 954종 데이터는 가장 큰 지식 덩어리지만, 우리 combat 데이터에는 어떤 기술을 썼는지 기록이 없어
+      기술 단위 피처는 라벨과 정합하지 않는다. 종 단위로 집계한 <span class="mono">배울 수 있는 최고 위력×상성</span> 같은
+      요약 피처로만 실험할 가치가 있다.
+    </div>
+  </section>
+
+  <!-- ═══════════════ 7. 라이선스 ═══════════════ -->
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">7 · 라이선스</div>
+      <h2>가져올 수 있는 것과 없는 것</h2>
+    </div>
+    <div class="cardgrid">
+      <div class="fcard">
+        <h3>소스 코드 — AGPL-3.0</h3>
+        <p>코드를 복사·이식하면 전염 조항이 적용된다. <b>코드 복사 금지.</b> 단, 데미지 공식·배율 같은
+        게임 규칙 자체는 사실(fact)이라 저작권 대상이 아니므로 수식을 보고 직접 재구현하는 것은 문제없다.</p>
+      </div>
+      <div class="fcard">
+        <h3>문서·에셋 — CC-BY-NC-SA-4.0</h3>
+        <p><code>docs/</code>(enemy-ai.md 등)와 게임 에셋. 인용 시 출처 표기, 비상업 조건.
+        일부 자동 생성 파일은 CC0. 한국어 번역은 별도 저장소 <code>pokerogue-locales</code>(서브모듈) —
+        기술·특성 한국어명이 필요하면 해당 저장소 라이선스를 별도 확인.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ 8. 방법론 ═══════════════ -->
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">8 · 방법론</div>
+      <h2>조사·검증 방법</h2>
+    </div>
+    <div class="prose">
+      <p><b>수집</b> — beta 브랜치를 <code>--filter=blob:none</code> 스파스 클론(10MB)으로 받아
+      <code>src/data · src/field · src/enums · src/modifier · src/phases · docs</code>를 체크아웃. 모든 수치는 소스 원문에서 grep/파싱으로 집계.</p>
+      <p><b>대조</b> — ① 타입표: <code>type.ts</code>의 중첩 switch를 파싱해 우리 <code>TYPE_MULTIPLIERS</code>와 324쌍 전수 비교.
+      ② 종족: <code>balance/species/generation-0*.ts</code>의 생성자 인자를 정규식 파싱(1,084종), 이름 정규화(성별 기호·하이픈·폼 접미사 처리)로
+      우리 base form 721종을 100% 매칭한 뒤 종족값 6항목·타입·전설 플래그·키·몸무게·기초 경험치를 필드별 대조.</p>
+      <p><b>한계</b> — 폼 배리에이션(메가 등)은 기준 폼만 대조했다. 기술·특성의 개별 효과 구현(부가효과 수치 등)은 카탈로그 수준으로 집계했고
+      1,000여 개 전부의 동작 검증은 범위 밖이다.</p>
+    </div>
+  </section>
+
+  <div class="foot">
+    조사 대상: pagefaultgames/pokerogue (beta, 2026-08-13 시점) · 대조 기준: pokemon_battle_prediction 저장소 데이터 ·
+    본 레포트의 판정은 모두 검증 스크립트 실행 결과에 근거함
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+﻿,Speed,Speed,Speed,Speed,Attack,Attack,Attack,Attack,Defense,Defense,Defense,Defense,HP,HP,HP,HP,Total,Total,Total,Total
+,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std
+Group,,,,,,,,,,,,,,,,,,,,
+그 외,631,63.2,60.0,26.9,631,75.1,74.0,28.9,631,71.5,66.0,29.8,631,68.1,65.0,26.4,631,415.7,420.0,109.0
+비행 타입,90,83.2,80.5,23.1,90,75.4,75.0,30.5,90,65.3,62.5,23.7,90,70.1,70.0,21.8,90,433.9,436.0,113.6
