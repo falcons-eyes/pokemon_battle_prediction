@@ -1,11 +1,28 @@
-# Poké Lab — 포켓몬 승부 예측
+<p align="center">
+  <img src="docs/assets/pokemon_logo.png" alt="Pokémon" width="340">
+</p>
 
-**두 포켓몬을 고르면 승률을 예측해 주는 로컬 데스크톱 앱**과, 그 뒤에 있는
-데이터 수집 → EDA → 머신러닝 → 통계 검증의 전 과정을 한 저장소에 담았습니다.
+<h1 align="center">Poké Lab — 포켓몬 승부 예측</h1>
 
 <p align="center">
-  <img src="docs/screenshots/app_main.png" alt="Poké Lab 실행 화면 — 두 포켓몬을 선택하면 승률과 판단 근거를 보여준다" width="900">
+  두 포켓몬을 고르면 <b>승률과 그 이유까지</b> 알려주는 데스크톱 배틀 연구소 🔬<br>
+  데이터 수집 → EDA → 머신러닝 → 통계 검증의 전 과정이 한 저장소에 담겨 있습니다.
 </p>
+
+<p align="center">
+  <img alt="Python 3.13" src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white">
+  <img alt="PyQt6" src="https://img.shields.io/badge/GUI-PyQt6-41CD52?logo=qt&logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikitlearn&logoColor=white">
+  <img alt="GroupKFold Accuracy 93.6%" src="https://img.shields.io/badge/GroupKFold%20Accuracy-93.6%25-f8d445">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/app_demo.gif" alt="Poké Lab 데모 — 리자몽과 거북왕을 선택해 예측하고, 위치를 교환해도 대칭 확률이 유지되는 모습" width="880">
+</p>
+
+<p align="center"><sub>
+  리자몽 vs 거북왕을 골라 <b>BATTLE START</b> → 확률 바가 차오르고, <b>⇄ 위치 교환</b>을 눌러도 확률이 정확히 뒤집힙니다.
+</sub></p>
 
 | | |
 | --- | --- |
@@ -68,6 +85,14 @@ poketmon.ipynb ──► pokemon_eda.ipynb ──► pokemon_battle_prediction.i
 - 타입별로 뚜렷한 능력치 프로파일이 존재합니다 (강철=방어, 전기=스피드 등).
 - PCA 2축(총량·배분 성향)만으로 전체 분산의 대부분이 설명됩니다 — "강한가"와
   "어디에 투자했는가"가 종족값의 두 기둥입니다.
+
+**대표 포켓몬 30종 동적 비교** — 세대별 대표 포켓몬을 한 마리씩 순회하며
+공식 일러스트와 Speed–Attack 공간 속 위치·백분위·공격 성향을 함께 보여줍니다.
+
+<p align="center">
+  <img src="eda_outputs/10_featured_pokemon_animation.gif" alt="대표 포켓몬 30종 동적 비교 — 일러스트와 Speed-Attack 산점도 위 위치를 순회" width="820">
+</p>
+
 - 전체 결과물: [`eda_outputs/`](eda_outputs/) · 요약 문서: [`docs/포켓몬_EDA_결과.md`](docs/포켓몬_EDA_결과.md)
 
 ### 2 · 승부 예측 모델 — `pokemon_battle_prediction.ipynb`
@@ -168,3 +193,5 @@ QT_QPA_PLATFORM=offscreen uv run python -m pokemon_battle_app.main --smoke-test
   원출처(포켓몬코리아)의 이용 조건을 확인하세요.
 - **PokeRogue 파생 데이터**는 게임 규칙·수치(사실)를 소스에서 파싱해 재기술한 것으로,
   AGPL-3.0 코드는 복사하지 않았습니다. 상세는 [`data/pokerogue_derived/README.md`](data/pokerogue_derived/README.md).
+- **Pokémon 로고**는 Wikimedia Commons에서 가져왔으며, Pokémon 상표와 로고의 권리는
+  Nintendo·Creatures·GAME FREAK에 있습니다. 이 저장소는 비상업 팬 학습 프로젝트입니다.
