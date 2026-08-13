@@ -14,6 +14,7 @@
   <img alt="PyQt6" src="https://img.shields.io/badge/GUI-PyQt6-41CD52?logo=qt&logoColor=white">
   <img alt="scikit-learn" src="https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikitlearn&logoColor=white">
   <img alt="GroupKFold Accuracy 93.6%" src="https://img.shields.io/badge/GroupKFold%20Accuracy-93.6%25-f8d445">
+  <img alt="License GPL-3.0" src="https://img.shields.io/badge/License-GPL--3.0-blue">
 </p>
 
 <p align="center">
@@ -186,12 +187,19 @@ uv run python -m pytest -q
 QT_QPA_PLATFORM=offscreen uv run python -m pokemon_battle_app.main --smoke-test
 ```
 
-## 데이터·라이선스 주의
+## 라이선스
 
-- **PyQt6**는 GPLv3 또는 상용 라이선스입니다. 외부 배포 전 적합성을 확인하세요.
-- **포켓몬 이미지**는 분석 과정에서 로컬 저장한 학습용 자산입니다. 공개 배포 전
-  원출처(포켓몬코리아)의 이용 조건을 확인하세요.
-- **PokeRogue 파생 데이터**는 게임 규칙·수치(사실)를 소스에서 파싱해 재기술한 것으로,
-  AGPL-3.0 코드는 복사하지 않았습니다. 상세는 [`data/pokerogue_derived/README.md`](data/pokerogue_derived/README.md).
-- **Pokémon 로고**는 Wikimedia Commons에서 가져왔으며, Pokémon 상표와 로고의 권리는
-  Nintendo·Creatures·GAME FREAK에 있습니다. 이 저장소는 비상업 팬 학습 프로젝트입니다.
+**소스 코드는 [GPL-3.0](LICENSE)입니다.** GUI의 핵심 의존성인 PyQt6가 GPLv3(또는 상용)로
+제공되므로, 결합 저작물의 배포 의무와 어긋나지 않도록 같은 라이선스를 채택했습니다.
+
+**다음 자산은 GPL-3.0의 적용 대상이 아니며, 각 권리자의 소유입니다.**
+
+- **포켓몬 이미지·로고·이름**: Pokémon 관련 상표와 일러스트의 권리는
+  Nintendo·Creatures·GAME FREAK에 있습니다. 이 저장소는 비상업 팬 학습 프로젝트이며,
+  이미지는 분석 과정에서 로컬 저장한 학습용 자산입니다. 재배포 전 원출처
+  (포켓몬코리아, Wikimedia Commons)의 이용 조건을 확인하세요.
+- **Kaggle combat 데이터**(`data/kaggle_pokedex_pokemon_data/`): 원 데이터셋의 이용
+  조건을 따릅니다.
+- **PokeRogue 파생 데이터**(`data/pokerogue_derived/`): 게임 규칙·수치(사실)를 소스에서
+  파싱해 재기술한 것으로, AGPL-3.0 코드는 복사하지 않았습니다.
+  상세는 [`data/pokerogue_derived/README.md`](data/pokerogue_derived/README.md).

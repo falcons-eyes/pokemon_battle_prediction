@@ -3,6 +3,8 @@ name = "pokemon_battle_prediction"
 version = "0.1.0"
 description = "포켓몬 EDA와 combat 데이터를 활용한 승부 예측 모델 및 PyQt6 데스크톱 앱"
 readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
 requires-python = ">=3.13,<3.14"
 dependencies = [
   "beautifulsoup4>=4.13,<5",
