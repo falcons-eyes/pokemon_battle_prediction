@@ -219,3 +219,6 @@ __marimo__/
 
 # 외부에서 받은 대용량 학습 산물(파이프라인 미사용, GitHub 50MB 경고 초과)
 data/kaggle_pokedex_pokemon_data/pokemon_RandomForest_model.pkl
+
+# 로컬 작업 상태 (저장소에 불필요)
+.fablize/
